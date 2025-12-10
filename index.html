@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MKStore — Clothes, Bags & More</title>
+    <meta name="description" content="MKStore demo — shop clothes, shoes, bags. Order via WhatsApp." />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">MK</div>
+      <div class="brand-text">
+        <h1>MKStore</h1>
+        <div class="muted">Clothes • Bags • Shoes — Order via WhatsApp</div>
+      </div>
+    </div>
+
+    <button id="nav-toggle" aria-label="Toggle menu" class="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="site-nav" class="nav">
+      <a href="#hero">Home</a>
+      <a href="#products">Shop</a>
+      <a href="#map">Location</a>
+      <a href="#about">About</a>
+      <a class="cta" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO / LANDING with background image (Option B: clothing display) -->
+  <section id="hero" class="hero">
+    <div class="hero-overlay">
+      <div class="hero-content">
+        <h2>MKStore — curated fashion & essentials</h2>
+        <p class="muted">Handpicked clothes, bags and shoes. Fast local delivery. Select color, then order on WhatsApp.</p>
+        <div class="hero-cta">
+          <a href="#products" class="btn">Shop Collection</a>
+          <a href="#map" class="btn ghost">Visit our store</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <main class="wrap">
+    <section id="products" class="products-section">
+      <div class="topbar">
+        <h2>Shop</h2>
+        <div class="filters">
+          <button class="filter-btn active" data-cat="all">All</button>
+          <button class="filter-btn" data-cat="clothes">Clothes</button>
+          <button class="filter-btn" data-cat="shoes">Shoes</button>
+          <button class="filter-btn" data-cat="bags">Bags</button>
+          <button class="filter-btn" data-cat="accessories">Accessories</button>
+        </div>
+      </div>
+
+      <div id="products-grid" class="grid">
+        <!-- Product: Classic Tee (clothes) -->
+        <article class="product-card" data-category="clothes" data-name="Classic Tee" data-price="6500">
+          <div class="card-media">
+            <img class="main-img" src="photos/classic.jpeg" alt="Classic Tee">
+          </div>
+          <div class="card-body">
+            <h3 class="product-title">Classic Tee</h3>
+            <div class="price">₦6,500</div>
+            <p class="muted">Soft cotton tee — regular fit.</p>
+
+            <div class="color-row" aria-label="Choose color">
+              <button class="color" data-img="https://images.unsplash.com/photo-1520975685509-3a9dcf8d4b82?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=abc" aria-label="White" style="background:#ffffff;border:1px solid #ddd"></button>
+              <button class="color" data-img="https://images.unsplash.com/photo-1520975685509-3a9dcf8d4b82?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=abc" aria-label="Black" style="background:#111"></button>
+              <button class="color" data-img="photos/blue.jpeg" aria-label="Blue" style="background:#4b8bd4"></button>
+            </div>
+
+            <div class="card-actions">
+              <select class="size-select" aria-label="Choose size">
+                <option value="">Size</option>
+                <option>S</option><option>M</option><option>L</option><option>XL</option>
+              </select>
+              <button class="btn order-btn" data-product>Order on WhatsApp</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product: Signature Hoodie -->
+        <article class="product-card" data-category="clothes" data-name="Signature Hoodie" data-price="12000">
+          <div class="card-media">
+            <img class="main-img" src="photos/hoodie.jpeg" alt="Signature Hoodie">
+          </div>
+          <div class="card-body">
+            <h3 class="product-title">Signature Hoodie</h3>
+            <div class="price">₦12,000</div>
+            <p class="muted">Embroidered MK logo, midweight.</p>
+
+            <div class="color-row">
+              <button class="color" data-img="photos/hoodie.jpeg" aria-label="Black" style="background:#111"></button>
+              <button class="color" data-img="photos/hood.jpeg" aria-label="Gray" style="background:#cfcfcf"></button>
+              <button class="color" data-img="https://images.unsplash.com/photo-1602810310932-3f4b7fbd3a2f?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=xyz" aria-label="Olive" style="background:#6b8b3b"></button>
+            </div>
+
+            <div class="card-actions">
+              <select class="size-select">
+                <option value="">Size</option>
+                <option>S</option><option>M</option><option>L</option><option>XL</option>
+              </select>
+              <button class="btn order-btn">Order on WhatsApp</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product: nike shoe -->
+        <article class="product-card" data-category="shoes" data-name="Urban Nike Shoe" data-price="8200">
+          <div class="card-media">
+            <img class="main-img" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=bag1" alt="Urban Tote Bag">
+          </div>
+          <div class="card-body">
+            <h3 class="product-title">Urban Tote Bag</h3>
+            <div class="price">₦8,200</div>
+            <p class="muted">Durable canvas tote.</p>
+
+            <div class="color-row">
+              <button class="color" data-img="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=bag1" aria-label="Natural" style="background:#f2e9dc"></button>
+              <button class="color" data-img="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=bag1" aria-label="Black" style="background:#111"></button>
+            </div>
+
+        <div class="card-actions">
+            <select class="size-select" disabled>
+                <option>One size</option>
+            </select>
+            <button class="btn order-btn">Order on WhatsApp</button>
+            </div>
+        </div>
+        </article>
+
+        <!-- Product: Retro Court Sneakers -->
+        <article class="product-card" data-category="shoes" data-name="Retro Court Sneakers" data-price="22000">
+        <div class="card-media">
+            <img class="main-img" src="photos/images.jpeg" alt="Retro Court Sneakers">
+        </div>
+        <div class="card-body">
+            <h3 class="product-title">Retro Court Sneakers</h3>
+            <div class="price">₦22,000</div>
+            <p class="muted">Classic skate-inspired silhouette.</p>
+
+        <div class="color-row">
+            <button class="color" data-img="" aria-label="White" style="background:#fff;border:1px solid #ddd"></button>
+            <button class="color" data-img="" aria-label="Black" style="background:#111"></button>
+        </div>
+
+            <div class="card-actions">
+            <select class="size-select">
+                <option value="">Size</option><option>39</option><option>40</option><option>41</option><option>42</option>
+            </select>
+            <button class="btn order-btn">Order on WhatsApp</button>
+            </div>
+        </div>
+        </article>
+
+        <!-- Product: Canvas Notebook (accessory) -->
+    <article class="product-card" data-category="accessories" data-name="Canvas Notebook" data-price="1200">
+        <div class="card-media">
+            <img class="main-img" src="photos/book.jpeg" alt="Canvas Notebook">
+        </div>
+        <div class="card-body">
+            <h3 class="product-title">Canvas Notebook</h3>
+            <div class="price">₦1,200</div>
+            <p class="muted">A5 notebook for notes and journaling.</p>
+            <div class="card-actions">
+            <select class="size-select" disabled>
+                <option>One size</option>
+            </select>
+            <button class="btn order-btn">Order on WhatsApp</button>
+            </div>
+        </div>
+    </article>
+
+    <article class="product-card" data-category="bags" data-name="Retro Court Sneakers" data-price="22000">
+        <div class="card-media">
+            <img class="main-img" src="photos/images.jpeg" alt="Retro Court Sneakers">
+        </div>
+        <div class="card-body">
+            <h3 class="product-title">Bag</h3>
+            <div class="price">₦22,500</div>
+            <p class="muted">Classic skate-inspired Bag.</p>
+
+        <div class="color-row">
+            <button class="color" data-img="https://images.unsplash.com/photo-1519741497154-0fcd6b3bf2d8?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=shoe1" aria-label="White" style="background:#fff;border:1px solid #ddd"></button>
+            <button class="color" data-img="https://images.unsplash.com/photo-1519741497154-0fcd6b3bf2d8?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=shoe1" aria-label="Black" style="background:#111"></button>
+        </div>
+
+            <div class="card-actions">
+            <select class="size-select">
+                <option value="">Size</option><option>39</option><option>40</option><option>41</option><option>42</option>
+            </select>
+            <button class="btn order-btn">Order on WhatsApp</button>
+            </div>
+        </div>
+        </article>
+        
+        <!-- skirts-->
+        <article class="product-card" data-category="clothes" data-name="bunny bra and skirt" data-price="10000">
+          <div class="card-media">
+            <img class="main-img" src="" alt="Urban Tote Bag">
+          </div>
+          <div class="card-body">
+            <h3 class="product-title">bunny Bra and skirt</h3>
+            <div class="price">₦10,000</div>
+            <p class="muted">Durable Skirts.</p>
+
+            <div class="color-row">
+              <button class="color" data-img="photos/redskirt.jpeg" aria-label="Natural" style="background:#f72415"></button>
+              <button class="color" data-img="photos/blackskirt.jpeg" aria-label="Black" style="background:#111"></button>
+            </div>
+
+        <div class="card-actions">
+            <select class="size-select" disabled>
+                <option>One size</option>
+            </select>
+            <button class="btn order-btn">Order on WhatsApp</button>
+            </div>
+        </div>
+        </article>
+
+        <!-- shirts-->
+        <article class="product-card" data-category="clothes" data-name="polo shirts" data-price="8300">
+          <div class="card-media">
+            <img class="main-img" src="photos/poloshirts.jpeg" alt="polo shirts">
+          </div>
+          <div class="card-body">
+            <h3 class="product-title">Polo Shirts</h3>
+            <div class="price">₦8,300</div>
+            <p class="muted">POLO Brand</p>
+
+            <div class="color-row">
+              <button class="color" data-img="" aria-label="Natural" style="background:#f2e9dc"></button>
+            </div>
+
+        <div class="card-actions">
+            <select class="size-select" disabled>
+                <option>One size</option>
+            </select>
+            <button class="btn order-btn">Order on WhatsApp</button>
+            </div>
+        </div>
+        </article>
+
+        <!--trouser-->
+        <article class="product-card" data-category="clothes" data-name="Jean Trousers" data-price="15000">
+          <div class="card-media">
+            <img class="main-img" src="photos/trousers .jpeg" alt="jean trousers">
+          </div>
+          <div class="card-body">
+            <h3 class="product-title">Jean Trousers</h3>
+            <div class="price">₦15,000</div>
+            <p class="muted">POLO Brand</p>
+
+        <div class="card-actions">
+            <select class="size-select" disabled>
+                <option>One size</option>
+            </select>
+            <button class="btn order-btn">Order on WhatsApp</button>
+            </div>
+        </div>
+        </article>
+        <!-- Add more product-card blocks as needed (copy/paste & edit data-name/data-price/images) -->
+      </div>
+    </section>
+
+    <section class="reviews-section">
+    <h2 class="review-title">What Our Customers Say</h2>
+
+    <div class="reviews-container">
+
+        <!-- Review 1 -->
+        <div class="review-card">
+            <img src="photos/rev2.jpeg" class="review-img" alt="">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+                “Fast delivery and the quality of the clothes is exactly as shown. 
+                The hoodie is very soft and comfortable. I’ll definitely shop here again!”
+            </p>
+            <h4 class="review-name">— Chinwe O.</h4>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card">
+            <img src="photos/rev3.jpeg" class="review-img" alt="">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+                “MKStore is legit. The shoes I ordered came in perfect condition 
+                and the price was very affordable. Customer service was very helpful on WhatsApp.”
+            </p>
+            <h4 class="review-name">— Michael A.</h4>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card">
+            <img src="photos/rev1.jpeg" class="review-img" alt="">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+                “I bought a bag for my sister and she loved it. Strong material and stylish.
+                Delivery was quick. Highly recommended store!”
+            </p>
+            <h4 class="review-name">— Faith B.</h4>
+        </div>
+
+    </div>
+</section>
+
+    <!-- MAP & CONTACT -->
+    <section id="map" class="map-section">
+    <div class="map-left">
+        <h3>Our Location</h3>
+        <!-- Replace the src below with your actual Google Maps embed iframe (Share → Embed a map) -->
+        <iframe class="map-embed" src="https://www.google.com/maps/embed?pb=YOUR_GOOGLE_MAP_EMBED_CODE" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <aside class="map-right">
+        <div class="info-card">
+        <h4>Contact & Delivery</h4>
+        <p class="muted">WhatsApp: <strong>+234 9111572363</strong></p>
+        <p class="muted">Working hours: <strong>9:00 — 18:00 (Mon—Sat)</strong></p>
+        <p class="muted">Delivery areas: <strong>Nationwide — contact us with your address for a delivery quote</strong></p>
+        <p class="muted">How to order: choose product → pick color/size → tap "Order on WhatsApp" → send message</p>
+        <a class="btn primary" href="https://wa.me/+2349111572363?text=Hello%20MKStore%2C%20I%20have%20a%20question." target="_blank">Message us on WhatsApp</a>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="info-card">
+        <h3>About MKStore</h3>
+        <p class="muted">MKStore is your one-stop online destination for high-quality products that cater to every lifestyle. From trendy clothing and stylish accessories to essential gadgets and home essentials, MKStore brings convenience, variety, and affordability right to your doorstep.
+
+Our mission is to provide an enjoyable shopping experience with easy navigation, secure payment options, and fast delivery. We also value our customers’ opinions, which is why reviews and ratings are highlighted to help you make informed choices.
+
+At MKStore, we believe shopping should be fun, simple, and reliable. Explore our diverse categories, discover amazing deals, and join the growing community of satisfied customers today!</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="info-card">
+        <h3>Need help?</h3>
+        <p class="muted">Have questions or need assistance? Our friendly support team is here to help you! Whether it’s about an order, product details, or returns, we’re just a message or call away. Your satisfaction is our priority!<code>+2349111572363</code></p>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      © <strong>MKStore</strong> — 2025. All right reserved.
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
